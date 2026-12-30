@@ -1,6 +1,7 @@
 import AppTrackingTransparency
 import GoogleMobileAds
 import UIKit
+import WebKit
 
 /// AdMob for the iOS app: the bottom banner, one rewarded ad and one full-screen ad.
 /// It is compiled into the app target (Google's SDK is a binary xcframework that can
@@ -24,7 +25,12 @@ public class AppBannerProvider: NSObject {
       started = true
       // Apple's tracking prompt comes first, then the ads SDK starts. Ads work either way;
       // without permission they are simply not personalised.
-      if #available(iOS 14, *), ATTrackingManager.trackingAuthorizationStatus == .notDetermined {
+      var ask = true
+      #if DEBUG
+      // test runs on the simulator pass SKIP_ATT=1 so the prompt doesn't cover the screens
+      if ProcessInfo.processInfo.environment["SKIP_ATT"] == "1" { ask = false }
+      #endif
+      if ask, #available(iOS 14, *), ATTrackingManager.trackingAuthorizationStatus == .notDetermined {
         DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
           ATTrackingManager.requestTrackingAuthorization { _ in
             DispatchQueue.main.async { MobileAds.shared.start(completionHandler: nil) }
@@ -68,8 +74,28 @@ public class AppBannerProvider: NSObject {
     }
     banner?.isHidden = false
     host.layoutIfNeeded()
+    #if DEBUG
+    makeInspectable()
+    #endif
     return NSNumber(value: Double(banner?.adSize.size.height ?? 0))
   }
+
+  #if DEBUG
+  /// Debug builds only: lets the simulator test reach the page through the Web Inspector.
+  static func makeInspectable() {
+    guard #available(iOS 16.4, *) else { return }
+    for scene in UIApplication.shared.connectedScenes {
+      guard let ws = scene as? UIWindowScene else { continue }
+      for w in ws.windows { mark(w) }
+    }
+  }
+
+  @available(iOS 16.4, *)
+  static func mark(_ v: UIView) {
+    if let wv = v as? WKWebView { wv.isInspectable = true }
+    for sub in v.subviews { mark(sub) }
+  }
+  #endif
 
   @objc(hide)
   public static func hide() {
