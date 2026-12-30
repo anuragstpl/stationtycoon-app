@@ -1,0 +1,20 @@
+12-30 11:08:44.778  1492  3037 E IPCThreadState: Binder transaction failure: 152742/29189/-3
+12-30 11:08:44.861  1492  1499 W .gms.persistent: Suspending all threads took: 7.324ms
+12-30 11:08:45.233  1544  3462 I Ads     : Parental control value is stale. Refreshing.
+12-30 11:08:45.237  1544  3462 W Ads     : Play store is not installed or the service for parental controls is not available.
+12-30 11:08:45.238  1544  3462 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-30 11:08:45.479  1147  3607 I IPCThreadState: oneway function results for code 2 on binder at 0x70bbd2565f80 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-30 11:08:47.092  1492  1569 E IPCThreadState: Binder transaction failure: 171850/29189/-22
+12-30 11:08:47.092  1492  1569 E IPCThreadState: Binder transaction failure: 171854/29189/-22
+12-30 11:08:48.442  4081  4431 I Ads     : This request is sent from a test device.
+12-30 11:08:48.589  1779  2122 D BluetoothHeadset: Binding service...
+12-30 11:08:48.706  1779  2341 D BluetoothHeadset: Proxy object connected
+12-30 11:08:48.708  1779  1779 E VS.BluetoothShim: java.lang.NoSuchMethodException: android.bluetooth.BluetoothHeadset.startScoUsingVirtualVoiceCall [class android.bluetooth.BluetoothDevice]
+12-30 11:08:48.747  4081  4514 W Ads     : Invoke Firebase method getInstance error.
+12-30 11:08:48.747  4081  4514 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+12-30 11:08:48.817  4081  4431 I Ads     : This request is sent from a test device.
+12-30 11:08:48.892  4081  4431 I Ads     : This request is sent from a test device.
+12-30 11:08:50.694  4081  4515 W Ads     : Not retrying to fetch app settings
+12-30 11:08:50.860  1492  1563 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 58 [CONTEXT service_id=218 ]
+12-30 11:08:50.870  4081  4448 W Ads     : Not retrying to fetch app settings
+12-30 11:08:50.913  4081  4436 W Ads     : Not retrying to fetch app settings

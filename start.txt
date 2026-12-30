@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.stationtycoon/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.stationtycoon/.MainActivity
+TotalTime: 1812
+WaitTime: 1814
+Complete
