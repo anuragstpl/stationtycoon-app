@@ -1,0 +1,5 @@
+EXCEPTION the web inspector did not answer
+"\n65\n+9.6 a second\n\n2\u00d7 rush\nVillage Halt\n\nTrains\n\nStalls\n\nStation\nLonger trainsLv 3\n54 passengers a train \u00b7 +1.8/s\n\n62\nFaster signalsLv 0\nA train every 22.0 s \u00b7 +0.9/s\n\n70\nTicket priceLv 3\n2.8 a ticket \u00b7 +1.5/s\n\n38\nNew platform1 of 6\nMore trains \u00b7 +7.7/s\n\n2.50K"
+EXCEPTION the web inspector did not answer
+"\n2.50K\n+9.6 a second\n\n2\u00d7 rush\nVillage Halt\n\nTrains\n\nStalls\n\nStation\nVillage Halt\nEarnings \u00d71 from stations behind you \u00b7 0 trains so far\nEarn 2.00M here to move up to Town Junction (2.70K so far)\nKeep "
+"{\"away\":{\"mins\":0,\"money\":0},\"baseRate\":9.572727272727272,\"capacity\":54,\"coachCount\":2,\"coaches\":3,\"earnedAll\":2998.026818181819,\"fare\":3,\"gains\":{\"coaches\":1.7727272727272716,\"fare\":1.472727272727274"
