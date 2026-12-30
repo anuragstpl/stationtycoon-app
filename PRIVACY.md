@@ -18,9 +18,8 @@ We do not collect, sell or share any personal information ourselves.
 
 ## Advertising
 
-The game is free and shows ads provided by Google AdMob: a banner on menu screens, an
-optional video you can choose to watch for a reward, and an occasional full-screen ad
-between rounds. To show and measure ads and to prevent fraud, the Google Mobile Ads SDK
+The game is free and shows ads provided by Google AdMob: a banner on the menu screen and
+optional videos you can choose to watch for a reward (rush hour, or doubled earnings). To show and measure ads and to prevent fraud, the Google Mobile Ads SDK
 may collect and share:
 
 - device identifiers such as the advertising ID,
